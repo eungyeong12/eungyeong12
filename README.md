@@ -1,6 +1,5 @@
 ![header](https://capsule-render.vercel.app/api?type=Waving&section=header&height=300&text=Welcome&fontAlignX=50&fontAlignY=45&color=0:F8B195,100:F67280&fontSize=100&fontColor=ffffff&desc=I'm%20Eungyeong%20Jo)
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=F67280&width=910&height=65&lines=%EC%82%AC%EC%9A%A9%EC%9E%90%EC%97%90%EA%B2%8C%EB%8A%94+%EC%9E%90%EC%97%B0%EC%8A%A4%EB%9F%AC%EC%9A%B4+%EA%B2%BD%ED%97%98%EC%9D%84%2C+%EB%8F%99%EB%A3%8C%EC%97%90%EA%B2%8C%EB%8A%94+%EC%9D%BD%EA%B8%B0+%EC%A2%8B%EC%9D%80+%EC%BD%94%EB%93%9C%EB%A5%BC+%EB%A7%8C%EB%93%9C%EB%8A%94+%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%A5%BC+%EC%A7%80%ED%96%A5%ED%95%A9%EB%8B%88%EB%8B%A4.)](https://git.io/typing-svg)
-
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=F67280&width=910&height=65&lines=%EC%96%B4%EB%96%A4+%EC%83%81%ED%99%A9%EC%97%90%EC%84%9C%EB%8F%84+%EC%82%AC%EC%9A%A9%EC%9E%90%EC%9D%98+%EC%9E%91%EC%97%85+%ED%9D%90%EB%A6%84%EC%9D%B4+%EB%81%8A%EA%B8%B0%EC%A7%80+%EC%95%8A%EA%B2%8C+%EC%84%A4%EA%B3%84%ED%95%98%EB%8A%94+%EB%AA%A8%EB%B0%94%EC%9D%BC+%EA%B0%9C%EB%B0%9C%EC%9E%90%EC%9E%85%EB%8B%88%EB%8B%A4.)](https://git.io/typing-svg)
 
 ## 🛠️ Skills
 
@@ -39,16 +38,6 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-
-## 📚 Study
-
-- reading-books-for-pigs (책 스터디)
-
-  [![GitHub](https://img.shields.io/badge/reading--books--for--pigs-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/aksworns22/reading-books-for-pigs)
-
-- 귀족인데 글 씁니다 (글쓰기 스터디)
-
-  [![GitHub](https://img.shields.io/badge/noble--notes-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/noble-notes)
 
 ## ✏️ Blog
 [![Velog's GitHub stats](https://velog-readme-stats.vercel.app/api/badge?name=eungyeong)](https://velog.io/@eungyeong12)
